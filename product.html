@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Продукти</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>.product-card { margin: 10px; border: 1px solid #008000; }</style>
+</head>
+<body>
+    <!-- Навигация като в index.html -->
+    <nav class="navbar navbar-expand-lg">...</nav>
+
+    <section class="container my-5">
+        <h1>Нашите Продукти</h1>
+        <div class="row">
+            <div class="col-md-4 product-card">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=300" alt="Био Храна">
+                <h5>Био Зеленчуци</h5>
+                <p>5€ <button class="btn btn-red add-to-cart" data-id="1" data-name="Био Зеленчуци" data-price="5">Добави</button></p>
+            </div>
+            <div class="col-md-4 product-card">
+                <img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=300" alt="Козметика">
+                <h5>Розова Козметика</h5>
+                <p>15€ <button class="btn btn-red add-to-cart" data-id="2" data-name="Розова Козметика" data-price="15">Добави</button></p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer mt-5">...</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

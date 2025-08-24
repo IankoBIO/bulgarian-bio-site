@@ -1,0 +1,32 @@
+let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+document.querySelectorAll('.add-to-cart').forEach(button => {
+    button.addEventListener('click', () => {
+        const product = {
+            id: button.dataset.id,
+            name: button.dataset.name,
+            price: parseFloat(button.dataset.price)
+        };
+        cart.push(product);
+        localStorage.setItem('cart', JSON.stringify(cart));
+        alert('Добавено в кошницата!');
+        updateCart();
+    });
+});
+
+function updateCart() {
+    document.querySelectorAll('a.nav-link[href="cart.html"]').forEach(link => {
+        link.textContent = `Кошница (${cart.length})`;
+    });
+}
+updateCart();
+
+if (document.getElementById('cart-items')) {
+    const tbody = document.getElementById('cart-items');
+    let total = 0;
+    cart.forEach(item => {
+        tbody.innerHTML += `<tr><td>${item.name}</td><td>${item.price}€</td></tr>`;
+        total += item.price;
+    });
+    document.getElementById('total-price').textContent = total;
+}
